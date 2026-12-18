@@ -1,0 +1,13 @@
+C:\Users\chala\OneDrive\Documents\Personal\Indian Hills\AdvDotNet\Unit2\gear-web\GearKeeper\GearKeeper.Api\obj\Debug\net10.0\GearKeeper.Api.csproj.AssemblyReference.cache
+C:\Users\chala\OneDrive\Documents\Personal\Indian Hills\AdvDotNet\Unit2\gear-web\GearKeeper\GearKeeper.Api\obj\Debug\net10.0\HotReload\Microsoft.NET.Sdk.BlazorWeb.HotReload.lib.module.js
+C:\Users\chala\OneDrive\Documents\Personal\Indian Hills\AdvDotNet\Unit2\gear-web\GearKeeper\GearKeeper.Api\obj\Debug\net10.0\HotReload\Microsoft.NET.Sdk.BlazorWeb.HotReload.BrowserTools.js
+C:\Users\chala\OneDrive\Documents\Personal\Indian Hills\AdvDotNet\Unit2\gear-web\GearKeeper\GearKeeper.Api\obj\Debug\net10.0\HotReload\Microsoft.NET.Sdk.BlazorWeb.HotReload.BrowserTools.Config.js
+C:\Users\chala\OneDrive\Documents\Personal\Indian Hills\AdvDotNet\Unit2\gear-web\GearKeeper\GearKeeper.Api\obj\Debug\net10.0\HotReload\browser-tools-key.public.json
+C:\Users\chala\OneDrive\Documents\Personal\Indian Hills\AdvDotNet\Unit2\gear-web\GearKeeper\GearKeeper.Api\obj\Debug\net10.0\HotReload\browser-tools-key.private.json
+C:\Users\chala\OneDrive\Documents\Personal\Indian Hills\AdvDotNet\Unit2\gear-web\GearKeeper\GearKeeper.Api\obj\Debug\net10.0\rpswa.dswa.cache.json
+C:\Users\chala\OneDrive\Documents\Personal\Indian Hills\AdvDotNet\Unit2\gear-web\GearKeeper\GearKeeper.Api\obj\Debug\net10.0\GearKeeper.Api.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\chala\OneDrive\Documents\Personal\Indian Hills\AdvDotNet\Unit2\gear-web\GearKeeper\GearKeeper.Api\obj\Debug\net10.0\GearKeeper.Api.AssemblyInfoInputs.cache
+C:\Users\chala\OneDrive\Documents\Personal\Indian Hills\AdvDotNet\Unit2\gear-web\GearKeeper\GearKeeper.Api\obj\Debug\net10.0\GearKeeper.Api.AssemblyInfo.cs
+C:\Users\chala\OneDrive\Documents\Personal\Indian Hills\AdvDotNet\Unit2\gear-web\GearKeeper\GearKeeper.Api\obj\Debug\net10.0\GearKeeper.Api.csproj.CoreCompileInputs.cache
+C:\Users\chala\OneDrive\Documents\Personal\Indian Hills\AdvDotNet\Unit2\gear-web\GearKeeper\GearKeeper.Api\obj\Debug\net10.0\GearKeeper.Api.MvcApplicationPartsAssemblyInfo.cs
+C:\Users\chala\OneDrive\Documents\Personal\Indian Hills\AdvDotNet\Unit2\gear-web\GearKeeper\GearKeeper.Api\obj\Debug\net10.0\GearKeeper.Api.MvcApplicationPartsAssemblyInfo.cache
